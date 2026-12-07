@@ -1,26 +1,25 @@
-
 class Solution {
     public int minimumBuckets(String hamsters) {
         int n = hamsters.length();
         int count = 0;
-        char[] arr = hamsters.toCharArray();
+        int lastBucket = -2;
         for (int i = 0; i < n; i++) {
-            if (arr[i] == 'H') {
-                if ((i > 0 && arr[i-1] == 'B') ||
-                    (i < n-1 && arr[i+1] == 'B')) {
-                    continue;
-                }
-                if (i+1 < n && arr[i+1] == '.') {
-                    count++;
-                    arr[i+1] = 'B';
-                }
-                else if (i > 0 && arr[i-1] == '.') {
-                    count++;
-                    arr[i-1] = 'B';
-                }
-                else {
-                    return -1;
-                }
+            if (hamsters.charAt(i) != 'H') {
+                continue;
+            }
+            if (lastBucket == i - 1) {
+                continue;
+            }
+            if (i + 1 < n && hamsters.charAt(i + 1) == '.') {
+                lastBucket = i + 1;
+                count++;
+            }
+            else if (i > 0 && hamsters.charAt(i - 1) == '.') {
+                lastBucket = i - 1;
+                count++;
+            }
+            else {
+                return -1;
             }
         }
         return count;
