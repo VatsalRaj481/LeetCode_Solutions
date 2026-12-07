@@ -1,0 +1,26 @@
+class Solution {
+    public int minimumBuckets(String hamsters) {
+        int n = hamsters.length(),count=0;
+        StringBuilder sb = new StringBuilder(hamsters);
+        for(int i=0;i<n;i++){
+            if(sb.charAt(i)=='H'){
+                if((i>0 && sb.charAt(i-1)=='B') || (i<n-1 && sb.charAt(i+1)=='B')){
+                    continue;
+                }
+                else if(i<n-1 && sb.charAt(i+1)=='.'){
+                    sb.setCharAt(i+1,'B');
+                    count++;
+                }
+                else if(i>0 && sb.charAt(i-1)=='.'){
+                    sb.setCharAt(i-1,'B');
+                    count++;
+                }
+                else{
+                    return -1;
+                }
+
+            }
+        }
+        return count;
+    }
+}
