@@ -475,6 +475,7 @@ Different leetcode questions solved
 | [3884-first-matching-character-from-both-ends](https://github.com/VatsalRaj481/LeetCode_Solutions/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 | [3968-maximum-manhattan-distance-after-all-moves](https://github.com/VatsalRaj481/LeetCode_Solutions/tree/main/3968-maximum-manhattan-distance-after-all-moves/) | Medium |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/VatsalRaj481/LeetCode_Solutions/tree/main/3970-shortest-path-with-at-most-k-consecutive-identical-characters/) | Medium |
+| [3986-number-of-elapsed-seconds-between-two-times](https://github.com/VatsalRaj481/LeetCode_Solutions/tree/main/3986-number-of-elapsed-seconds-between-two-times/) | Easy |
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -568,6 +569,7 @@ Different leetcode questions solved
 | [3875-construct-uniform-parity-array-i](https://github.com/VatsalRaj481/LeetCode_Solutions/tree/main/3875-construct-uniform-parity-array-i/) | Easy |
 | [3876-construct-uniform-parity-array-ii](https://github.com/VatsalRaj481/LeetCode_Solutions/tree/main/3876-construct-uniform-parity-array-ii/) | Medium |
 | [3968-maximum-manhattan-distance-after-all-moves](https://github.com/VatsalRaj481/LeetCode_Solutions/tree/main/3968-maximum-manhattan-distance-after-all-moves/) | Medium |
+| [3986-number-of-elapsed-seconds-between-two-times](https://github.com/VatsalRaj481/LeetCode_Solutions/tree/main/3986-number-of-elapsed-seconds-between-two-times/) | Easy |
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
