@@ -275,6 +275,7 @@ Different leetcode questions solved
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1291-sequential-digits](https://github.com/VatsalRaj481/LeetCode_Solutions/tree/main/1291-sequential-digits/) | Medium |
+| [2232-minimize-result-by-adding-parentheses-to-expression](https://github.com/VatsalRaj481/LeetCode_Solutions/tree/main/2232-minimize-result-by-adding-parentheses-to-expression/) | Medium |
 | [3020-find-the-maximum-number-of-elements-in-subset](https://github.com/VatsalRaj481/LeetCode_Solutions/tree/main/3020-find-the-maximum-number-of-elements-in-subset/) | Medium |
 | [3345-smallest-divisible-digit-product-i](https://github.com/VatsalRaj481/LeetCode_Solutions/tree/main/3345-smallest-divisible-digit-product-i/) | Easy |
 | [3411-maximum-subarray-with-equal-products](https://github.com/VatsalRaj481/LeetCode_Solutions/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
@@ -449,6 +450,7 @@ Different leetcode questions solved
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/VatsalRaj481/LeetCode_Solutions/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/VatsalRaj481/LeetCode_Solutions/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/VatsalRaj481/LeetCode_Solutions/tree/main/2213-longest-substring-of-one-repeating-character/) | Hard |
+| [2232-minimize-result-by-adding-parentheses-to-expression](https://github.com/VatsalRaj481/LeetCode_Solutions/tree/main/2232-minimize-result-by-adding-parentheses-to-expression/) | Medium |
 | [2390-removing-stars-from-a-string](https://github.com/VatsalRaj481/LeetCode_Solutions/tree/main/2390-removing-stars-from-a-string/) | Medium |
 | [2409-count-days-spent-together](https://github.com/VatsalRaj481/LeetCode_Solutions/tree/main/2409-count-days-spent-together/) | Easy |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/VatsalRaj481/LeetCode_Solutions/tree/main/2472-maximum-number-of-non-overlapping-palindrome-substrings/) | Hard |
