@@ -485,6 +485,7 @@ Different leetcode questions solved
 | [3884-first-matching-character-from-both-ends](https://github.com/VatsalRaj481/LeetCode_Solutions/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 | [3968-maximum-manhattan-distance-after-all-moves](https://github.com/VatsalRaj481/LeetCode_Solutions/tree/main/3968-maximum-manhattan-distance-after-all-moves/) | Medium |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/VatsalRaj481/LeetCode_Solutions/tree/main/3970-shortest-path-with-at-most-k-consecutive-identical-characters/) | Medium |
+| [3983-subsequence-after-one-replacement](https://github.com/VatsalRaj481/LeetCode_Solutions/tree/main/3983-subsequence-after-one-replacement/) | Medium |
 | [3986-number-of-elapsed-seconds-between-two-times](https://github.com/VatsalRaj481/LeetCode_Solutions/tree/main/3986-number-of-elapsed-seconds-between-two-times/) | Easy |
 ## Counting
 | Problem Name | Difficulty |
@@ -854,6 +855,7 @@ Different leetcode questions solved
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/VatsalRaj481/LeetCode_Solutions/tree/main/3534-path-existence-queries-in-a-graph-ii/) | Hard |
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/VatsalRaj481/LeetCode_Solutions/tree/main/3734-lexicographically-smallest-palindromic-permutation-greater-than-target/) | Hard |
 | [3884-first-matching-character-from-both-ends](https://github.com/VatsalRaj481/LeetCode_Solutions/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
+| [3983-subsequence-after-one-replacement](https://github.com/VatsalRaj481/LeetCode_Solutions/tree/main/3983-subsequence-after-one-replacement/) | Medium |
 ## Graph Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
