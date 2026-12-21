@@ -1470,6 +1470,7 @@ Different leetcode questions solved
 | [0185-department-top-three-salaries](https://github.com/VatsalRaj481/LeetCode_Solutions/tree/main/0185-department-top-three-salaries/) | Hard |
 | [0511-game-play-analysis-i](https://github.com/VatsalRaj481/LeetCode_Solutions/tree/main/0511-game-play-analysis-i/) | Easy |
 | [0596-classes-with-at-least-5-students](https://github.com/VatsalRaj481/LeetCode_Solutions/tree/main/0596-classes-with-at-least-5-students/) | Easy |
+| [0602-friend-requests-ii-who-has-the-most-friends](https://github.com/VatsalRaj481/LeetCode_Solutions/tree/main/0602-friend-requests-ii-who-has-the-most-friends/) | Medium |
 | [0607-sales-person](https://github.com/VatsalRaj481/LeetCode_Solutions/tree/main/0607-sales-person/) | Easy |
 | [0610-triangle-judgement](https://github.com/VatsalRaj481/LeetCode_Solutions/tree/main/0610-triangle-judgement/) | Easy |
 | [0619-biggest-single-number](https://github.com/VatsalRaj481/LeetCode_Solutions/tree/main/0619-biggest-single-number/) | Easy |
