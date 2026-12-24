@@ -542,6 +542,7 @@ Different leetcode questions solved
 | [0223-rectangle-area](https://github.com/VatsalRaj481/LeetCode_Solutions/tree/main/0223-rectangle-area/) | Medium |
 | [0241-different-ways-to-add-parentheses](https://github.com/VatsalRaj481/LeetCode_Solutions/tree/main/0241-different-ways-to-add-parentheses/) | Medium |
 | [0279-perfect-squares](https://github.com/VatsalRaj481/LeetCode_Solutions/tree/main/0279-perfect-squares/) | Medium |
+| [0319-bulb-switcher](https://github.com/VatsalRaj481/LeetCode_Solutions/tree/main/0319-bulb-switcher/) | Medium |
 | [0371-sum-of-two-integers](https://github.com/VatsalRaj481/LeetCode_Solutions/tree/main/0371-sum-of-two-integers/) | Medium |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/VatsalRaj481/LeetCode_Solutions/tree/main/0405-convert-a-number-to-hexadecimal/) | Easy |
 | [0415-add-strings](https://github.com/VatsalRaj481/LeetCode_Solutions/tree/main/0415-add-strings/) | Easy |
@@ -1514,4 +1515,8 @@ Different leetcode questions solved
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/VatsalRaj481/LeetCode_Solutions/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
+## Brainteaser
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0319-bulb-switcher](https://github.com/VatsalRaj481/LeetCode_Solutions/tree/main/0319-bulb-switcher/) | Medium |
 <!---LeetCode Topics End-->
