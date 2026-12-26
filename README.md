@@ -201,6 +201,7 @@ Different leetcode questions solved
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/VatsalRaj481/LeetCode_Solutions/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/VatsalRaj481/LeetCode_Solutions/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/VatsalRaj481/LeetCode_Solutions/tree/main/3841-palindromic-path-queries-in-a-tree/) | Hard |
+| [3842-toggle-light-bulbs](https://github.com/VatsalRaj481/LeetCode_Solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/VatsalRaj481/LeetCode_Solutions/tree/main/3872-longest-arithmetic-sequence-after-changing-at-most-one-element/) | Medium |
 | [3875-construct-uniform-parity-array-i](https://github.com/VatsalRaj481/LeetCode_Solutions/tree/main/3875-construct-uniform-parity-array-i/) | Easy |
 | [3876-construct-uniform-parity-array-ii](https://github.com/VatsalRaj481/LeetCode_Solutions/tree/main/3876-construct-uniform-parity-array-ii/) | Medium |
@@ -290,6 +291,7 @@ Different leetcode questions solved
 | [3718-smallest-missing-multiple-of-k](https://github.com/VatsalRaj481/LeetCode_Solutions/tree/main/3718-smallest-missing-multiple-of-k/) | Easy |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/VatsalRaj481/LeetCode_Solutions/tree/main/3720-lexicographically-smallest-permutation-greater-than-target/) | Medium |
 | [3731-find-missing-elements](https://github.com/VatsalRaj481/LeetCode_Solutions/tree/main/3731-find-missing-elements/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/VatsalRaj481/LeetCode_Solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3934-smallest-unique-subarray](https://github.com/VatsalRaj481/LeetCode_Solutions/tree/main/3934-smallest-unique-subarray/) | Hard |
 ## Enumeration
 | Problem Name | Difficulty |
@@ -393,6 +395,7 @@ Different leetcode questions solved
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/VatsalRaj481/LeetCode_Solutions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3731-find-missing-elements](https://github.com/VatsalRaj481/LeetCode_Solutions/tree/main/3731-find-missing-elements/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/VatsalRaj481/LeetCode_Solutions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
+| [3842-toggle-light-bulbs](https://github.com/VatsalRaj481/LeetCode_Solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/VatsalRaj481/LeetCode_Solutions/tree/main/3947-maximum-number-of-items-from-sale-ii/) | Medium |
 | [3974-maximum-total-sum-of-k-selected-elements](https://github.com/VatsalRaj481/LeetCode_Solutions/tree/main/3974-maximum-total-sum-of-k-selected-elements/) | Medium |
 ## String
@@ -1094,6 +1097,7 @@ Different leetcode questions solved
 | [3417-zigzag-grid-traversal-with-skip](https://github.com/VatsalRaj481/LeetCode_Solutions/tree/main/3417-zigzag-grid-traversal-with-skip/) | Easy |
 | [3498-reverse-degree-of-a-string](https://github.com/VatsalRaj481/LeetCode_Solutions/tree/main/3498-reverse-degree-of-a-string/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/VatsalRaj481/LeetCode_Solutions/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
+| [3842-toggle-light-bulbs](https://github.com/VatsalRaj481/LeetCode_Solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
